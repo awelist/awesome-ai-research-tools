@@ -81,6 +81,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Dataset Search (Google)](https://datasetsearch.research.google.com/) – Search engine for public datasets.
 - [NVIDIA NGC Datasets](https://catalog.ngc.nvidia.com/) – Vision, speech, and scientific datasets.
 - [OpenML](https://www.openml.org/) – Platform for dataset exploration and benchmarking.
+- [YouTube Transcript AI](https://apify.com/plainprobe/youtube-transcript-ai) – Paid Apify Actor for building transcript datasets from YouTube videos, playlists or channels, exported as text, timestamped segments or chunks.
 
 ## Reproducibility & Experiment Tracking
 
