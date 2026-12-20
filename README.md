@@ -82,6 +82,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Dataset Search (Google)](https://datasetsearch.research.google.com/) – Search engine for public datasets.
 - [NVIDIA NGC Datasets](https://catalog.ngc.nvidia.com/) – Vision, speech, and scientific datasets.
 - [OpenML](https://www.openml.org/) – Platform for dataset exploration and benchmarking.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open CC BY 4.0 clinical knowledge graph, WHO Asia-Pacific calculator methodologies, and 15-language health directory via zero-auth MCP and OpenAPI (Zenodo DOI: 10.5281/zenodo.25181432; educational, zero-PHI).
 
 ## Reproducibility & Experiment Tracking
 
