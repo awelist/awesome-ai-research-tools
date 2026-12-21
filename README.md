@@ -31,6 +31,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Google Colab](https://colab.research.google.com/) – Free GPU-enabled notebooks for research and prototyping.
 - [Kaggle Notebooks](https://www.kaggle.com/code) – Notebook environment with free GPUs and large datasets.
 - [Deepnote](https://deepnote.com/) – Collaborative research notebooks with real-time editing.
+- [AION](https://github.com/ztxtech/aion) – Time-series research harness for AI agents that registers project hooks, audits forecasts and evaluation samples, and routes experiments and reviews through Magpie and Orca.
 
 ## Model Training & Experiments
 
