@@ -64,6 +64,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Literature Search & Paper Tools
 
 - [arXiv](https://arxiv.org/) – Primary repository for ML and AI research papers.
+- [OpiCalc Research](https://www.opicalc.com/research) — Freemium biomedical research workspace with AI-assisted PDF chat and tools for planning research studies.
 - [Papers With Code](https://paperswithcode.com/) – SOTA benchmarks and paper-to-code mappings.
 - [ar5iv](https://ar5iv.labs.arxiv.org/) – Effortless HTML versions of arXiv papers.
 - [Semantic Scholar](https://www.semanticscholar.org/) – AI-powered academic search engine.
