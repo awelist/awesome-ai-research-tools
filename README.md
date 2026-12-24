@@ -73,6 +73,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [ExplainPaper](https://www.explainpaper.com/) – Highlight sections of papers and get explanations.
 - [PaperFlow](https://paperflow.one/) — Browser-based summaries, translations, and Markdown notes from text-based research PDFs; sign-in and plan limits apply.
 - [Bibby AI](https://trybibby.com/) – AI LaTeX editor for research papers with citation search across scholarly databases and BibTeX validation.
+- [AutoResearch](https://autoresearch.me/en/) – Hosted end-to-end AI research system from a research question through literature search, code, experiments and a paper draft; private beta by application and administrator approval.
 
 ## Dataset Tools
 
