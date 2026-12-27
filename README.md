@@ -73,6 +73,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [ExplainPaper](https://www.explainpaper.com/) – Highlight sections of papers and get explanations.
 - [PaperFlow](https://paperflow.one/) — Browser-based summaries, translations, and Markdown notes from text-based research PDFs; sign-in and plan limits apply.
 - [Bibby AI](https://trybibby.com/) – AI LaTeX editor for research papers with citation search across scholarly databases and BibTeX validation.
+- [IPtorch](https://iptorch.com/free-patent-search-connector) - Free mechanical patent prior-art search, full-text inspection, and public Streamable HTTP MCP server across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with pay-per-run claim charts.
 
 ## Dataset Tools
 
